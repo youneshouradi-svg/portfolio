@@ -55,3 +55,5 @@ Puis ouvrir <http://localhost:8000>.
 ## Déploiement
 
 Le site est 100 % statique : il peut être déposé tel quel sur GitHub Pages, Netlify, Vercel ou tout hébergement web classique.
+
+Version en ligne : <https://youneshouradi-svg.github.io/portfolio/> — GitHub Pages, branche `main`, racine du dépôt.
