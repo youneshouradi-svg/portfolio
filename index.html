@@ -1,0 +1,516 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Younes Houradi — Technicien informatique · BTS SIO SISR</title>
+  <meta name="description" content="Portfolio de Younes Houradi, étudiant en BTS SIO SISR : réseaux, systèmes, cybersécurité, veille technologique et développement web. Recherche une alternance.">
+  <meta name="author" content="Younes Houradi">
+  <meta name="theme-color" content="#f4f1e8">
+  <meta property="og:title" content="Younes Houradi — Technicien informatique">
+  <meta property="og:description" content="Étudiant en BTS SIO SISR. Réseaux, systèmes et cybersécurité. À la recherche d'une alternance.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1a17'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23f4f1e8' text-anchor='middle'%3EYH%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div class="scroll-bar" aria-hidden="true"></div>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17H3V9l2-5h14l2 5v8h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M3 9h18"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2-2z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v4c0 1.7 2.7 3 6 3s6-1.3 6-3v-4"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="m8.5 13-2 8 5.5-3 5.5 3-2-8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-rss" viewBox="0 0 24 24"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.5"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">YH</span>
+        <span class="brand-name">Younes Houradi</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#profil">Profil</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#projets">Projets</a>
+        <a href="#veille">Veille</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="assets/cv-younes-houradi.pdf" download>
+        CV <svg class="icon"><use href="#i-download"/></svg>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+        <svg class="icon menu-icon"><use href="#i-menu"/></svg>
+        <svg class="icon close-icon"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="accueil">
+      <div class="wrap hero-grid">
+        <div class="hero-main">
+          <p class="kicker reveal"><span class="dot"></span> Disponible pour une alternance · 2 j / 3 j</p>
+          <h1 class="reveal">
+            Technicien<br>
+            <em>informatique</em><br>
+            en devenir.
+          </h1>
+          <p class="hero-intro reveal">Je m'appelle <strong>Younes Houradi</strong>. Étudiant en 2<sup>e</sup> année de BTS SIO option SISR, je construis, sécurise et dépanne des infrastructures — du poste de travail au serveur.</p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-dark" href="#projets">Voir mes projets <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-line" href="assets/cv-younes-houradi.pdf" download>Télécharger le CV <svg class="icon"><use href="#i-download"/></svg></a>
+          </div>
+        </div>
+        <aside class="hero-side reveal">
+          <div class="portrait-card">
+            <div class="portrait-top">
+              <span class="monogram">YH</span>
+              <span class="portrait-label">BTS SIO · SISR</span>
+            </div>
+            <div class="portrait-terminal" aria-hidden="true">
+              <p><span>➜</span> whoami</p>
+              <p class="out">younes.houradi</p>
+              <p><span>➜</span> cat objectif.txt</p>
+              <p class="out">alternance — technicien informatique</p>
+              <p><span>➜</span> ping stage</p>
+              <p class="out ok">La Monnaie de Paris · 2 mois</p>
+              <p class="cursor-line"><span>➜</span> <i class="cursor"></i></p>
+            </div>
+            <ul class="portrait-facts">
+              <li><svg class="icon"><use href="#i-pin"/></svg> Beauchamp (95)</li>
+              <li><svg class="icon"><use href="#i-car"/></svg> Permis B · Véhiculé</li>
+            </ul>
+          </div>
+          <div class="hero-stamp">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <defs><path id="circlePath" d="M50,50 m-36,0 a36,36 0 1,1 72,0 a36,36 0 1,1 -72,0"/></defs>
+              <text><textPath href="#circlePath">RÉSEAUX · SYSTÈMES · CYBER · SUPPORT · </textPath></text>
+            </svg>
+            <span>2026</span>
+          </div>
+        </aside>
+      </div>
+      <div class="wrap hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-set">
+            <span>Active Directory</span><i>✳</i><span>Proxmox</span><i>✳</i><span>Wireshark</span><i>✳</i><span>GLPI</span><i>✳</i><span>Cisco</span><i>✳</i><span>PHP</span><i>✳</i><span>MySQL</span><i>✳</i><span>JavaScript</span><i>✳</i><span>VPN</span><i>✳</i><span>Hyper-V</span><i>✳</i>
+          </div>
+          <div class="marquee-set">
+            <span>Active Directory</span><i>✳</i><span>Proxmox</span><i>✳</i><span>Wireshark</span><i>✳</i><span>GLPI</span><i>✳</i><span>Cisco</span><i>✳</i><span>PHP</span><i>✳</i><span>MySQL</span><i>✳</i><span>JavaScript</span><i>✳</i><span>VPN</span><i>✳</i><span>Hyper-V</span><i>✳</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFIL -->
+    <section class="section" id="profil">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-num">01 / Profil</p>
+          <h2>Un pied dans les serveurs,<br><em>l'autre sur le terrain.</em></h2>
+        </div>
+        <div class="profile-grid">
+          <div class="profile-text reveal">
+            <p class="large">Je ne me contente pas d'apprendre la théorie : je monte des labos, je casse des choses, je les répare.</p>
+            <p>Pendant deux mois à <strong>La Monnaie de Paris</strong>, j'ai accompagné les utilisateurs au quotidien via GLPI, configuré un firewall pour réguler les accès Internet et déployé des machines virtuelles sous Proxmox. Des missions concrètes, avec de vraies contraintes et de vrais utilisateurs.</p>
+            <p>Mon parcours de footballeur semi-professionnel, formé au PSG en U17, et mes expériences de coaching (U6/U7) et d'animation périscolaire m'ont appris autre chose : écouter, expliquer, garder son calme et faire avancer un groupe.</p>
+            <p>Je cherche aujourd'hui une <strong>alternance de technicien informatique</strong> où je pourrai continuer à progresser sur le terrain, avec un rythme de 2 jours en formation et 3 jours en entreprise.</p>
+          </div>
+          <aside class="profile-aside reveal">
+            <div class="aside-block">
+              <p class="aside-label">Coordonnées</p>
+              <a href="mailto:younes.houradi@gmail.com">younes.houradi@gmail.com</a>
+              <a href="tel:+33663562488">06 63 56 24 88</a>
+            </div>
+            <div class="aside-block">
+              <p class="aside-label">Langues</p>
+              <ul class="lang-list">
+                <li><span>Français</span><span class="level">C2</span></li>
+                <li><span>Arabe</span><span class="level">C2</span></li>
+                <li><span>Anglais</span><span class="level">B1</span></li>
+              </ul>
+            </div>
+            <div class="aside-block">
+              <p class="aside-label">En dehors du clavier</p>
+              <p class="aside-note">Football semi-pro · Natation · Musique</p>
+            </div>
+          </aside>
+        </div>
+        <div class="stats reveal">
+          <div><strong>2<sup>e</sup></strong><span>année de BTS SIO SISR</span></div>
+          <div><strong>2</strong><span>mois de stage en entreprise</span></div>
+          <div><strong>8</strong><span>projets menés</span></div>
+          <div><strong>3</strong><span>certifications</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section class="section section-tint" id="expertise">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-num">02 / Expertise</p>
+          <h2>Une boîte à outils<br><em>orientée terrain.</em></h2>
+        </div>
+        <div class="expertise-list">
+          <article class="expertise-row reveal">
+            <div class="expertise-title">
+              <span class="num">01</span>
+              <h3>Réseaux &amp;<br>Infrastructure</h3>
+            </div>
+            <p class="expertise-desc">Administrer, segmenter et sécuriser. Du poste utilisateur au serveur virtualisé.</p>
+            <div class="expertise-tags">
+              <span>Active Directory</span><span>Windows Server</span><span>DHCP / DNS</span><span>GPO</span><span>Firewall</span><span>VPN</span><span>Proxmox</span><span>Hyper-V</span><span>VirtualBox</span><span>Wireshark</span><span>Cisco</span><span>GLPI</span>
+            </div>
+          </article>
+          <article class="expertise-row reveal">
+            <div class="expertise-title">
+              <span class="num">02</span>
+              <h3>Développement<br>web</h3>
+            </div>
+            <p class="expertise-desc">Concevoir et développer des applications propres, de la base de données à l'interface.</p>
+            <div class="expertise-tags">
+              <span>PHP</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>SQL / MySQL</span><span>Python</span><span>React</span><span>Git / GitHub</span><span>MERISE</span><span>phpMyAdmin</span>
+            </div>
+          </article>
+          <article class="expertise-row reveal">
+            <div class="expertise-title">
+              <span class="num">03</span>
+              <h3>Support &amp;<br>méthodes</h3>
+            </div>
+            <p class="expertise-desc">Diagnostiquer, accompagner, documenter. Le contact humain fait partie du métier.</p>
+            <div class="expertise-tags">
+              <span>Support utilisateur</span><span>Gestion de parc</span><span>Diagnostic &amp; dépannage</span><span>Installation &amp; configuration</span><span>Documentation</span><span>VS Code</span><span>Microsoft Teams</span><span>Travail en équipe</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="section" id="projets">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-num">03 / Projets</p>
+          <h2>Des idées, du code,<br><em>des machines qui tournent.</em></h2>
+          <p class="section-sub">Huit projets étudiants et personnels, de la base de données à l'infrastructure réseau et aux applications web.</p>
+        </div>
+        <div class="projects">
+          <article class="project project-featured reveal">
+            <div class="project-meta"><span>01</span><span>Infrastructure · Projet PPE</span></div>
+            <h3>Infrastructure réseau — BioVision</h3>
+            <p>Conception et déploiement d'un système d'information multi-sites sous Windows Server : annuaire Active Directory, résolution DNS redondante et adressage DHCP segmenté par VLAN, jusqu'à la jonction des postes clients au domaine.</p>
+            <ul class="project-points">
+              <li><svg class="icon"><use href="#i-check"/></svg> Domaine <strong>BioVision.com</strong> : OU par service, utilisateurs, groupes et intégration des postes.</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> DNS primaire Windows Server et secondaire Debian, zones directe et inverse.</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> DHCP multi-VLAN : 7 étendues, exclusions, bail de 5 jours et options routeur / DNS.</li>
+            </ul>
+            <div class="project-tags"><span>Windows Server 2019</span><span>Active Directory</span><span>DNS</span><span>DHCP</span><span>VLAN</span><span>Debian 11</span></div>
+          </article>
+          <article class="project project-featured project-showcase reveal">
+            <div class="showcase-media">
+              <img src="assets/le-courcelle.jpg" alt="Page d'accueil du site Le Courcelle, café et restaurant à Casablanca" width="1600" height="785" loading="lazy">
+            </div>
+            <div class="showcase-body">
+              <div class="project-meta"><span>02</span><span>Application web · Full-stack</span></div>
+              <h3>Le Courcelle — réservation restaurant</h3>
+              <p>Site vitrine et application de réservation pour un café-restaurant à Casablanca : carte des plats, création de compte, réservation par créneau et espace administrateur pour gérer les utilisateurs, les réservations et les plats.</p>
+              <div class="project-tags"><span>PHP</span><span>MySQL</span><span>Architecture MVC</span><span>Authentification</span><span>Back-office</span><span>JavaScript</span></div>
+              <div class="project-actions">
+                <a class="project-link" href="https://portal-harvey-spending-von.trycloudflare.com/" target="_blank" rel="noopener noreferrer">Voir le site <svg class="icon"><use href="#i-arrow"/></svg></a>
+                <span class="project-note">Démo en ligne · PHP / MySQL</span>
+              </div>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project-meta"><span>03</span><span>Base de données</span></div>
+            <h3>E-Boutique — conception BDD</h3>
+            <p>Modélisation complète : MCD, MLD, MPD, dictionnaire de données, puis implémentation de la base relationnelle en PHP / SQL.</p>
+            <div class="project-tags"><span>MERISE</span><span>SQL</span><span>PHP</span><span>MySQL</span></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-meta"><span>04</span><span>Application web</span></div>
+            <h3>Réservation hôtelière</h3>
+            <p>Plateforme complète : recherche d'hôtels, comptes clients, gestion des réservations et interface d'administration.</p>
+            <div class="project-tags"><span>PHP</span><span>MySQL</span><span>CSS</span></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-meta"><span>05</span><span>Application web</span></div>
+            <h3>Blog en ligne</h3>
+            <p>Blog avec inscription, connexion et publication d'articles, développé de A à Z en PHP et MySQL.</p>
+            <div class="project-tags"><span>PHP</span><span>MySQL</span><span>Authentification</span></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-meta"><span>06</span><span>Site web</span></div>
+            <h3>Site vitrine d'entreprise</h3>
+            <p>Site vitrine responsive mettant en avant une activité, avec navigation fluide et mise en page moderne.</p>
+            <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-meta"><span>07</span><span>Infrastructure</span></div>
+            <h3>Lab réseau virtualisé</h3>
+            <p>Laboratoire personnel sous VirtualBox : routage, segmentation VLAN, firewall et tests de connectivité entre machines.</p>
+            <div class="project-tags"><span>VirtualBox</span><span>VLAN</span><span>Firewall</span><span>Routage</span></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-meta"><span>08</span><span>Jeu web</span></div>
+            <h3>Puissance 4</h3>
+            <p>Jeu Puissance 4 jouable dans le navigateur : grille dynamique, détection d'alignements et interface soignée.</p>
+            <div class="project-tags"><span>JavaScript</span><span>HTML5</span><span>CSS3</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VEILLE -->
+    <section class="section section-tint" id="veille">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-num">04 / Veille</p>
+          <h2>Rester à jour,<br><em>sans subir le bruit.</em></h2>
+          <p class="section-sub">Une veille hebdomadaire sur la cybersécurité et les infrastructures, appuyée sur des sources officielles, des alertes automatisées et une lecture critique.</p>
+        </div>
+        <div class="watch-grid">
+          <aside class="watch-method reveal">
+            <p class="watch-label"><svg class="icon"><use href="#i-rss"/></svg> Méthode</p>
+            <h3>Une veille utile,<br>pas une collection de liens.</h3>
+            <div class="watch-method-block">
+              <h4>Thèmes suivis</h4>
+              <ul class="watch-topics">
+                <li><span>01</span> Vulnérabilités &amp; menaces</li>
+                <li><span>02</span> Réseaux, cloud &amp; hébergement</li>
+                <li><span>03</span> Outils du SI : GLPI, AD, sauvegarde</li>
+              </ul>
+            </div>
+            <div class="watch-method-block">
+              <h4>Rythme &amp; outils</h4>
+              <p>30 minutes par semaine : flux RSS dans Feedly, alertes Google et bulletins du CERT-FR.</p>
+            </div>
+            <div class="watch-method-block">
+              <h4>Réflexe</h4>
+              <p>Vérifier la source, qualifier l'impact, tester le correctif en labo, puis documenter.</p>
+            </div>
+          </aside>
+          <div class="watch-feed">
+            <div class="watch-feed-head reveal">
+              <h3>Dernières lectures</h3>
+              <span>Nov. — déc. 2026</span>
+            </div>
+            <article class="watch-item reveal">
+              <div class="watch-meta">
+                <time class="watch-date" datetime="2026-12-01">1<sup>er</sup> déc. 2026</time>
+                <span class="watch-source">CERT-FR</span>
+              </div>
+              <h4><a href="https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1650/" target="_blank" rel="noopener noreferrer">Vulnérabilité dans Samba <svg class="icon"><use href="#i-external"/></svg></a></h4>
+              <p>Une vulnérabilité permettant une atteinte à l'intégrité des données affecte Samba. Un point à surveiller pour les partages de fichiers et les environnements Active Directory.</p>
+            </article>
+            <article class="watch-item reveal">
+              <div class="watch-meta">
+                <time class="watch-date" datetime="2026-12-01">1<sup>er</sup> déc. 2026</time>
+                <span class="watch-source">Le Monde Informatique</span>
+              </div>
+              <h4><a href="https://www.lemondeinformatique.fr/infrastructure-cloud/free-pro-decroche-secnumcloud-3-2-pour-son-cloud-prive" target="_blank" rel="noopener noreferrer">Free Pro obtient SecNumCloud 3.2 <svg class="icon"><use href="#i-external"/></svg></a></h4>
+              <p>La qualification SecNumCloud 3.2 de l'ANSSI pour le cloud privé de Free Pro donne un repère concret pour évaluer un hébergement de confiance.</p>
+            </article>
+            <article class="watch-item reveal">
+              <div class="watch-meta">
+                <time class="watch-date" datetime="2026-11-30">30 nov. 2026</time>
+                <span class="watch-source">CERT-FR</span>
+              </div>
+              <h4><a href="https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1646/" target="_blank" rel="noopener noreferrer">Multiples vulnérabilités dans GLPI <svg class="icon"><use href="#i-external"/></svg></a></h4>
+              <p>Élévation de privilèges et injection de code indirecte (XSS) dans GLPI, l'outil de gestion de parc utilisé en support. Le CERT-FR renvoie au bulletin de l'éditeur pour les correctifs.</p>
+            </article>
+            <article class="watch-item reveal">
+              <div class="watch-meta">
+                <time class="watch-date" datetime="2026-11-30">30 nov. 2026</time>
+                <span class="watch-source">CERT-FR</span>
+              </div>
+              <h4><a href="https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1644/" target="_blank" rel="noopener noreferrer">Vulnérabilités dans les produits Cisco <svg class="icon"><use href="#i-external"/></svg></a></h4>
+              <p>Exécution de code arbitraire à distance dans plusieurs produits Cisco : un rappel de l'importance du suivi des firmwares sur les équipements réseau.</p>
+            </article>
+          </div>
+        </div>
+        <div class="watch-sources reveal">
+          <span>Sources suivies</span>
+          <ul>
+            <li><a href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener noreferrer">CERT-FR</a></li>
+            <li><a href="https://cyber.gouv.fr/" target="_blank" rel="noopener noreferrer">ANSSI</a></li>
+            <li><a href="https://www.lemondeinformatique.fr/" target="_blank" rel="noopener noreferrer">Le Monde Informatique</a></li>
+            <li><a href="https://news.ycombinator.com/" target="_blank" rel="noopener noreferrer">Hacker News</a></li>
+            <li><a href="https://feedly.com/" target="_blank" rel="noopener noreferrer">Feedly</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARCOURS -->
+    <section class="section section-tint" id="parcours">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-num">05 / Parcours</p>
+          <h2>Un chemin entre<br><em>école et terrain.</em></h2>
+        </div>
+        <div class="journey">
+          <div class="journey-col reveal">
+            <h3 class="journey-title"><svg class="icon"><use href="#i-graduation"/></svg> Formation</h3>
+            <div class="timeline">
+              <div class="tl">
+                <span class="tl-date">2026 — 2027</span>
+                <h4>BTS SIO · option SISR</h4>
+                <p class="tl-org">CFA INSTA, Paris · 2<sup>e</sup> année</p>
+                <p>En alternance : administration systèmes et réseaux, cybersécurité, support et gestion de parc.</p>
+              </div>
+              <div class="tl">
+                <span class="tl-date">2025 — 2026</span>
+                <h4>BTS SIO · option SLAM</h4>
+                <p class="tl-org">IPSSI, Paris · 1<sup>re</sup> année</p>
+                <p>Développement web, bases de données et méthodes de conception.</p>
+              </div>
+              <div class="tl">
+                <span class="tl-date">2024</span>
+                <h4>Baccalauréat général</h4>
+                <p class="tl-org">Lycée Louis Jouvet, Taverny</p>
+                <p>Spécialités Mathématiques et SVT.</p>
+              </div>
+            </div>
+          </div>
+          <div class="journey-col reveal">
+            <h3 class="journey-title"><svg class="icon"><use href="#i-briefcase"/></svg> Expérience</h3>
+            <div class="timeline">
+              <div class="tl">
+                <span class="tl-date">2026 · Stage de 2 mois</span>
+                <h4>Technicien informatique</h4>
+                <p class="tl-org">La Monnaie de Paris</p>
+                <ul>
+                  <li>Support et assistance aux utilisateurs via GLPI (incidents matériels et logiciels).</li>
+                  <li>Configuration d'un firewall pour réguler les accès Internet du réseau.</li>
+                  <li>Déploiement et administration d'une infrastructure virtualisée sous Proxmox.</li>
+                  <li>Installation et configuration de logiciels et d'équipements informatiques.</li>
+                </ul>
+              </div>
+              <div class="tl">
+                <span class="tl-date">2025 — 2026</span>
+                <h4>Projets étudiants &amp; personnels</h4>
+                <p class="tl-org">IPSSI, Paris</p>
+                <ul>
+                  <li>Conception de bases de données et développement d'applications web.</li>
+                  <li>Mise en place d'un lab réseau virtualisé et sécurisation des accès.</li>
+                  <li>Travail en équipe, documentation et présentation des livrables.</li>
+                </ul>
+              </div>
+              <div class="tl tl-accent">
+                <span class="tl-date">Prochaine étape</span>
+                <h4>Alternance — technicien informatique</h4>
+                <p>2 jours en formation, 3 jours en entreprise. Disponible pour échanger dès maintenant.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & PLUS -->
+    <section class="section" id="certifications">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-num">06 / Certifications &amp; plus</p>
+          <h2>Les preuves,<br><em>et ce qu'il y a autour.</em></h2>
+        </div>
+        <div class="certs">
+          <div class="cert reveal"><h3>PIX</h3><p>Compétences numériques certifiées.</p></div>
+          <div class="cert reveal"><h3>ANSSI</h3><p>Cybersécurité et bonnes pratiques.</p></div>
+          <div class="cert reveal"><h3>CNIL</h3><p>Protection des données personnelles.</p></div>
+        </div>
+        <div class="exam-doc reveal">
+          <div class="exam-doc-copy">
+            <p class="exam-doc-kicker">Épreuve E5 · Session 2027 · Annexe 6</p>
+            <h3>Tableau de synthèse des réalisations</h3>
+            <p>Le dossier officiel du BTS SIO SISR : dix projets menés en formation et cinq missions réalisées à la Monnaie de Paris, reliés aux compétences attendues par l'épreuve.</p>
+          </div>
+          <div class="exam-doc-actions">
+            <a class="btn btn-dark" href="assets/tableau-synthese-E5-HOURADI.pdf" target="_blank" rel="noopener">Ouvrir le PDF <svg class="icon"><use href="#i-external"/></svg></a>
+            <a class="exam-doc-alt" href="assets/tableau-synthese-E5-HOURADI.xlsx" download>Version Excel <svg class="icon"><use href="#i-download"/></svg></a>
+          </div>
+        </div>
+        <div class="facts-grid">
+          <div class="fact-card reveal">
+            <h3><svg class="icon"><use href="#i-spark"/></svg> Soft skills</h3>
+            <div class="facts-tags">
+              <span>Organisé &amp; rigoureux</span><span>Curieux &amp; autodidacte</span><span>Esprit d'équipe</span><span>Sens du contact</span><span>Pédagogie</span><span>Gestion de groupe</span>
+            </div>
+          </div>
+          <div class="fact-card reveal">
+            <h3><svg class="icon"><use href="#i-globe"/></svg> Centres d'intérêt</h3>
+            <ul class="interest-list">
+              <li><strong>Football</strong><span>Semi-professionnel, formé au PSG U17, coach bénévole U6/U7.</span></li>
+              <li><strong>Natation</strong><span>Discipline et régularité.</span></li>
+              <li><strong>Musique</strong><span>Une autre façon de décompresser.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="section-num">07 / Contact</p>
+            <h2>Une alternance à pourvoir ?<br><em>Parlons-en.</em></h2>
+            <p>Je recherche un contrat d'apprentissage de <strong>technicien informatique</strong>, avec un rythme de 2 jours en formation et 3 jours en entreprise. Basé à Beauchamp (95), mobile grâce au permis B.</p>
+            <div class="contact-actions">
+              <a class="btn btn-light" href="mailto:younes.houradi@gmail.com?subject=Alternance%20%E2%80%94%20Technicien%20informatique"><svg class="icon"><use href="#i-mail"/></svg> Écrire un email</a>
+              <a class="btn btn-outline-light" href="tel:+33663562488"><svg class="icon"><use href="#i-phone"/></svg> 06 63 56 24 88</a>
+            </div>
+          </div>
+          <div class="contact-details">
+            <div><span>Localisation</span><strong>Beauchamp (95250)</strong></div>
+            <div><span>Mobilité</span><strong>Permis B · Véhiculé</strong></div>
+            <div><span>Email</span><a href="mailto:younes.houradi@gmail.com">younes.houradi@gmail.com</a></div>
+            <div><span>Téléphone</span><a href="tel:+33663562488">06 63 56 24 88</a></div>
+            <a class="contact-cv" href="assets/cv-younes-houradi.pdf" download>CV complet en PDF <svg class="icon"><use href="#i-download"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Younes Houradi</p>
+      <p class="footer-note">Conçu et codé à la main · HTML, CSS, JavaScript</p>
+      <a href="#top" class="to-top" aria-label="Retour en haut"><svg class="icon"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
